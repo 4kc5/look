@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.MotorcycleControl" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryDark">@color/bg</item>
+        <item name="colorAccent">@color/blue</item>
+    </style>
+</resources>

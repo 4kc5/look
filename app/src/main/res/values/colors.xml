@@ -1,0 +1,17 @@
+<resources>
+    <color name="bg">#0E1420</color>
+    <color name="panel">#141B28</color>
+    <color name="panel2">#1A2333</color>
+    <color name="line2">#2A3648</color>
+    <color name="text_main">#E7EDF5</color>
+    <color name="muted">#7C8BA0</color>
+
+    <color name="blue">#4A90F7</color>
+    <color name="blueDim">#2E5FB0</color>
+    <color name="red">#DD4436</color>
+    <color name="redDim">#9C261B</color>
+    <color name="green">#2FA856</color>
+    <color name="greenDim">#186B34</color>
+    <color name="orange">#E08A34</color>
+    <color name="orangeDim">#A8501A</color>
+</resources>
